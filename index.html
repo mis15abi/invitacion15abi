@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mis 15 Años - Abi</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Video fondo -->
+    <video id="video-fondo" autoplay muted loop playsinline>
+      <source src="video.mp4" type="video/mp4" />
+    </video>
+    <div class="capa-video"></div>
+
+    <audio id="musica" loop preload="auto">
+      <source src="cancion.mp3" type="audio/mp3" />
+    </audio>
+
+    <div id="pantalla-superpuesta">
+      <div class="contenedor-sobre" onclick="abrirSobre()">
+        <div class="sobre-espalda"></div>
+        <div class="sobre-carta">
+          <h1 class="fuente-manuscrita">Abi</h1>
+        </div>
+        <div class="sobre-frente"></div>
+        <div class="sobre-solapa"></div>
+        <div class="sello-lacre">A</div>
+      </div>
+      <p class="texto-tocar">Toca el sello para abrir</p>
+    </div>
+
+    <div class="contenedor-tarjeta" id="contenido-principal">
+      <div class="tarjeta">
+        <div class="marco-dorado"></div>
+
+        <header class="revelar">
+          <div class="icono-corazon"></div>
+          <p class="texto-introduccion">
+            TENGO EL PLACER DE INVITARTE A CELEBRAR MIS
+          </p>
+          <h1 class="titulo-pagina">Quince Años</h1>
+          <p class="fuente-manuscrita nombre-destacado">Abigail</p>
+
+          <!-- Foto 1 -->
+          <div class="marco-foto-portada">
+            <img src="1.jpeg" alt="Abigail" />
+          </div>
+        </header>
+
+        <section class="seccion-contador revelar">
+          <h3>Faltan:</h3>
+          <div id="temporizador">
+            <div class="caja-tiempo">
+              <span id="dias">00</span><small>Días</small>
+            </div>
+            <div class="caja-tiempo">
+              <span id="horas">00</span><small>Horas</small>
+            </div>
+            <div class="caja-tiempo">
+              <span id="minutos">00</span><small>Min</small>
+            </div>
+            <div class="caja-tiempo">
+              <span id="segundos">00</span><small>Seg</small>
+            </div>
+          </div>
+        </section>
+
+        <section class="detalles-evento revelar">
+          <div class="linea-encabezado">
+            <span class="adorno-floral"></span>
+            <h2 class="titulo-seccion-evento">LA FIESTA</h2>
+            <span class="adorno-floral adorno-derecho"></span>
+          </div>
+
+          <div class="item-detalle">
+            <div class="contenedor-item-detalle">
+              <span class="icono">📅</span>
+              <p class="texto-dorado-cursiva">Sábado 23 de Enero</p>
+            </div>
+          </div>
+
+          <div class="item-detalle">
+            <div class="contenedor-item-detalle">
+              <span class="icono">🕒</span>
+              <p class="texto-dorado-cursiva">Recepción: 21:30 hs</p>
+            </div>
+          </div>
+
+          <div class="item-detalle">
+            <div class="contenedor-item-detalle">
+              <span class="icono">🥂</span>
+              <p class="texto-dorado-cursiva">Llevar bebidas</p>
+            </div>
+          </div>
+
+          <div class="codigo-vestimenta">
+            <svg
+              class="icono-dresscode"
+              viewBox="0 0 64 64"
+              width="48"
+              height="48"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M28 13C28 9.5 30 8 32.5 8C35.5 8 37 10 37 12.5C37 15.5 32 17 32 21V25"
+                stroke="#D4AF37"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M32 25L55 40C56.5 41 57 42.5 56.5 44C56 45.2 54.8 46 53.5 46H10.5C9.2 46 8 45.2 7.5 44C7 42.5 7.5 41 9 40L32 25Z"
+                stroke="#D4AF37"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <p class="titulo-codigo-vestimenta">DRESS CODE</p>
+            <p class="subtitulo-codigo-vestimenta">ELEGANTE SPORT</p>
+            <p class="texto-dorado-cursiva nota-dresscode">
+              Color bordó reservado para la cumpleañera
+            </p>
+          </div>
+
+          <!-- GPS mapa -->
+          <div class="item-detalle">
+            <div class="contenedor-ubicacion">
+              <div class="marco-mapa">
+                <iframe
+                  src="https://maps.google.com/maps?q=-27.483361638406592,-58.93656597915531&hl=es&z=16&output=embed"
+                  width="100%"
+                  height="220"
+                  style="border: 0"
+                  allowfullscreen=""
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                ></iframe>
+              </div>
+
+              <div class="contenedor-enlace-ubicacion">
+                <span class="icono">📍</span>
+                <a
+                  href="https://www.google.com/maps/dir/?api=1&destination=-27.483361638406592,-58.93656597915531"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="enlace-ubicacion"
+                >
+                  Cómo llegar
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="seccion-regalo">
+            <p class="texto-regalo">
+              Tu presencia es lo más importante, pero si querés obsequiarme algo
+              más podés hacerlo acá:
+            </p>
+            <button class="boton-alias" onclick="copiarAlias()">
+              ♥ REGALAME UN MIMO ACÁ
+            </button>
+          </div>
+        </section>
+
+        <!-- Foto 2 -->
+        <section class="seccion-foto-separador revelar">
+          <div class="marco-polaroid">
+            <div class="contenedor-img-polaroid">
+              <img src="2.jpeg" alt="Abigail" />
+            </div>
+          </div>
+        </section>
+
+        <section class="seccion-rsvp revelar">
+          <h2 class="titulo-seccion-evento">CONFIRMACIÓN</h2>
+          <p class="texto-rsvp">
+            Confirmá tu asistencia antes del
+            <span class="texto-dorado-cursiva fecha-rsvp">15 de enero</span>
+          </p>
+          <button class="boton-confirmar" onclick="confirmarAsistencia()">
+            ♥ CONFIRMAR POR WHATSAPP
+          </button>
+        </section>
+
+        <footer class="revelar">
+          <p>¡Te esperamos para compartir una noche inolvidable!</p>
+        </footer>
+      </div>
+    </div>
+
+    <!-- Modales -->
+    <div id="modal-alias" class="modal-contenedor hidden">
+      <div class="modal-contenido">
+        <span class="modal-cerrar" onclick="cerrarModal()">&times;</span>
+        <h3 class="titulo-seccion-evento">¡ALIAS COPIADO!</h3>
+        <p>El alias fue copiado al portapapeles con éxito:</p>
+        <div class="caja-alias"><span>abi.15.mp</span></div>
+        <button class="boton-confirmar" onclick="cerrarModal()">ACEPTAR</button>
+      </div>
+    </div>
+
+    <!-- Contenedor petalos -->
+    <div id="petalos-container"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
